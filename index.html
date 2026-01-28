@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For drama 2f1</title>
+    <style>
+      .dark {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background-color: black;
+        color: white;
+        min-height: 100vh;
+      }
+      .light {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        min-height: 100vh;
+        align-items: center;
+        background-color: white;
+        color: black;
+      }
+      button {
+        width: 100px;
+        height: 70px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>I am the preparation demo task</h1>
+    <div
+      class="container"
+      style="width: 400px; height: 400px; background-color: cadetblue"
+    ></div>
+    <button class="dark-btn" style="padding: 15px; margin: 10px">
+      click me to turn dark
+    </button>
+    <button class="light-btn" style="padding: 15px; margin: 10px">
+      click me to turn light
+    </button>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, tempora!
+    </p>
+    <p>lorem prikolno</p>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus ipsam at
+      porro reiciendis ducimus voluptatum sit dolor! Nihil, debitis totam!
+    </p>
+
+    
+    <script>
+      const btnDark = document.querySelector(".dark-btn");
+      const btnLight = document.querySelector(".light-btn");
+      const pTags = document.querySelectorAll("p");
+      console.log(pTags);
+
+      btnDark.addEventListener("click", function () {
+        document.querySelector("body").classList.add("dark");
+        document.querySelector("body").classList.remove("light");
+      });
+      btnLight.addEventListener("click", function () {
+        document.querySelector("body").classList.remove("dark");
+        document.querySelector("body").classList.add("light");
+      });
+    </script>
+  </body>
+</html>
